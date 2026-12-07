@@ -1,0 +1,22 @@
+# Deep Learning
+torch
+torchvision
+
+# Data Processing and Analysis
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+
+# Image Quality Evaluation
+scikit-image
+
+# GIS and Spatial Analysis
+geopandas
+folium
+branca
+pyarrow
+
+# Jupyter Notebook
+jupyter
