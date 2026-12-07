@@ -280,7 +280,7 @@ within the notebook.
 │   ├── ssim_land_cover.png
 │   └── spatial_analysis.png
 ├── report/
-│   └── Project_Report.pdf
+│   └── INFO-6147_Capstone_Report.pdf
 ```
 
 ## References and Data Sources
